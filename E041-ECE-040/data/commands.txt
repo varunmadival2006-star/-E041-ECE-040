@@ -1,0 +1,7 @@
+# ECE-040 commands — process in file order
+LOAD_PATIENTS|patients.csv
+LOAD_DEVICES|devices.csv
+LOAD_USAGE|usage_logs.csv
+LOAD_CHANGES|battery_changes.csv
+RUN|2026-10-24
+RUN|2026-10-31
